@@ -17,5 +17,11 @@ class Controler:
     ):
         self.db.append(new_data)
 
+    def get(
+        self,
+        id: int
+    ):
+        return self.db[id]
+
 
 __all__ = [Controler]

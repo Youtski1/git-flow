@@ -17,5 +17,11 @@ class Controler:
     ):
         self.db.append(new_data)
 
+    def delete(
+        self,
+        id: int
+    ):
+        self.db.pop(id)
+
 
 __all__ = [Controler]

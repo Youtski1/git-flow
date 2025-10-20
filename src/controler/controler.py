@@ -11,5 +11,11 @@ class Controler:
     ):
         self.db = db
 
+    def add(
+        self,
+        new_data: Any
+    ):
+        self.db.append(new_data)
+
 
 __all__ = [Controler]
